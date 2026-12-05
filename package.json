@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-canvas-link-to-group",
-	"version": "1.0.2",
+	"version": "1.0.3",
 	"description": "Create links to specific groups in Canvas and jump directly to them.",
 	"main": "main.js",
 	"scripts": {
@@ -15,7 +15,7 @@
 		"obsidian-plugin",
 		"obsidian-canvas"
 	],
-	"author": "TGRRRR",
+	"author": "Autoptimism",
 	"license": "MIT",
 	"devDependencies": {
 		"@types/node": "^16.11.6",
