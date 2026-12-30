@@ -4,8 +4,8 @@
 	"version": "1.0.3",
 	"minAppVersion": "1.8.10",
 	"description": "Create links to specific groups in Canvas and jump directly to them.",
-	"author": "Autoptimism",
-	"authorUrl": "https://github.com/autoptimism",
+	"author": "Mysembly",
+	"authorUrl": "https://github.com/mysembly",
 	"fundingUrl": "https://ko-fi.com/tigr19",
 	"isDesktopOnly": false
 }

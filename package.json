@@ -15,7 +15,7 @@
 		"obsidian-plugin",
 		"obsidian-canvas"
 	],
-	"author": "Autoptimism",
+	"author": "Mysembly",
 	"license": "MIT",
 	"devDependencies": {
 		"@types/node": "^16.11.6",
